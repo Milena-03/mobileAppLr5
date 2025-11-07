@@ -54,7 +54,6 @@ class ShoppingListActivity : AppCompatActivity() {
 
     private fun setupClickListeners() {
         val deleteCompletedButton: Button = findViewById(R.id.button_delete_completed)
-        val backButton: Button = findViewById(R.id.button_back)
 
         deleteCompletedButton.setOnClickListener {
             lifecycleScope.launch {
@@ -65,11 +64,6 @@ class ShoppingListActivity : AppCompatActivity() {
                     Toast.LENGTH_SHORT
                 ).show()
             }
-        }
-
-        // КНОПКА ВОЗВРАТА НА ГЛАВНЫЙ ЭКРАН
-        backButton.setOnClickListener {
-            finish() // Закрываем текущую активность и возвращаемся назад
         }
     }
 
